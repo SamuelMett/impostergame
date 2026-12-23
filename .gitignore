@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+
+# Built front end (copied into the server by `npm run build`)
+server/Spoofed.Server/wwwroot/
+
+# Node
+node_modules/
+client/dist/
+*.log
+
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
