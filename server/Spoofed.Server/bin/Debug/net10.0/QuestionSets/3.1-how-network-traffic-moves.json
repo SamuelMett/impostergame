@@ -1,0 +1,98 @@
+{
+  "id": "3.1",
+  "title": "3.1 How Network Traffic Moves",
+  "unit": "Unit 3: Networking and Network Security",
+  "description": "Packets, routing, IP and MAC addresses, ARP, NAT and DNS.",
+  "pairs": [
+    {
+      "question": "Data is split into small pieces to travel across a network. What are those pieces called?",
+      "spooferQuestion": "Name something that gets delivered in the mail.",
+      "answer": "Packets",
+      "explanation": "Data is broken into packets. Each one travels on its own and is put back together at the destination."
+    },
+    {
+      "question": "Every IP packet's header carries two addresses. What are they?",
+      "spooferQuestion": "Name the two ends of any trip.",
+      "answer": "Source and destination IP addresses",
+      "explanation": "The source address says where the packet came from; the destination address tells routers where to send it."
+    },
+    {
+      "question": "Which device forwards packets between different networks?",
+      "spooferQuestion": "Name a piece of tech you'd find in most homes.",
+      "answer": "A router",
+      "explanation": "Routers read the destination IP address and pick the next hop toward that network."
+    },
+    {
+      "question": "At which OSI layer do routers mainly work?",
+      "spooferQuestion": "Pick a number from 1 to 7.",
+      "answer": "Layer 3, the Network layer",
+      "explanation": "Routers make decisions using IP addresses, which live at Layer 3."
+    },
+    {
+      "question": "What does a switch look at to decide which port to send a frame out of?",
+      "spooferQuestion": "Name a brand of computer.",
+      "answer": "The destination MAC address",
+      "explanation": "Switches learn which MAC address is on which port and keep it in a MAC address table."
+    },
+    {
+      "question": "How many bits long is an IPv4 address?",
+      "spooferQuestion": "Pick a number between 8 and 128.",
+      "answer": "32 bits",
+      "explanation": "IPv4 addresses are 32 bits, written as four 8-bit numbers like 192.168.1.10."
+    },
+    {
+      "question": "How many bits long is a MAC address?",
+      "spooferQuestion": "Pick an even number between 10 and 100.",
+      "answer": "48 bits",
+      "explanation": "A MAC address is 48 bits, usually written as six pairs of hex digits like 3C:22:FB:1A:09:7E."
+    },
+    {
+      "question": "Which protocol finds the MAC address that goes with an IP address on the local network?",
+      "spooferQuestion": "Type any three-letter acronym.",
+      "answer": "ARP (Address Resolution Protocol)",
+      "explanation": "A device broadcasts \"Who has this IP?\" and the owner replies with its MAC address."
+    },
+    {
+      "question": "With ARP spoofing, an attacker can secretly sit between two devices. What is that attack called?",
+      "spooferQuestion": "Name a spot in a line of people.",
+      "answer": "A man-in-the-middle (on-path) attack",
+      "explanation": "ARP has no authentication, so fake ARP replies can trick devices into sending their traffic through the attacker."
+    },
+    {
+      "question": "Is 192.168.1.10 a public or a private IP address?",
+      "spooferQuestion": "Would you want your diary to be public or private?",
+      "answer": "Private",
+      "explanation": "192.168.0.0/16 is a private range. It can't be reached directly from the internet."
+    },
+    {
+      "question": "NAT lets many devices on a home network share one of what?",
+      "spooferQuestion": "Name something that can be public or private.",
+      "answer": "One public IP address",
+      "explanation": "The router swaps private addresses for its single public address on the way out, and keeps a table to send replies back."
+    },
+    {
+      "question": "Each router lowers a packet's TTL by 1. What happens to the packet when TTL reaches 0?",
+      "spooferQuestion": "What happens to leftovers that sit in the fridge too long?",
+      "answer": "The router throws it away (drops it)",
+      "explanation": "TTL stops packets from looping forever. The router discards the packet and usually sends back an ICMP Time Exceeded message."
+    },
+    {
+      "question": "What does DNS turn a name like posnack.org into?",
+      "spooferQuestion": "Name something you write on an envelope.",
+      "answer": "An IP address",
+      "explanation": "DNS is like the internet's phone book: it looks up the IP address for a domain name."
+    },
+    {
+      "question": "What port does DNS use by default?",
+      "spooferQuestion": "Pick a number between 1 and 100.",
+      "answer": "53",
+      "explanation": "DNS uses port 53, mostly over UDP for quick lookups and TCP for larger responses."
+    },
+    {
+      "question": "Which DNS record type maps a name to an IPv4 address?",
+      "spooferQuestion": "Type a single capital letter.",
+      "answer": "An A record",
+      "explanation": "A records hold IPv4 addresses; AAAA records hold IPv6 addresses."
+    }
+  ]
+}
