@@ -39,7 +39,7 @@ Everyone plays the Spoofer once before anyone plays it twice, and nobody gets it
 | Back end | ASP.NET Core 10 (C#), SignalR for live rooms, minimal API endpoints |
 | Front end | React 19 + TypeScript, Vite, React Router, `@microsoft/signalr` |
 | Tests | xUnit (game rules, question sets, full rounds over real SignalR connections), Vitest (front-end helpers) |
-| CI | GitHub Actions runs both test suites and the production build on every push and pull request to `dev`, `stage` and `main` |
+| CI | GitHub Actions (`.github/workflows/server.yml` and `client.yml`) runs both test suites and the production build on every push and pull request to `dev`, `stage` and `main` |
 
 ```
 impostergame/
